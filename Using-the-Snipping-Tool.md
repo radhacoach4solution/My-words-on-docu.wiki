@@ -13,7 +13,7 @@ You can use the Snipping tool to perform the following:
 To grab a new image or screenshot from any application or webpage, perform the following steps:
 
 **Pre-requisites:**
-Stay on the page from where you want to capture the image
+Ensure that you have kept open the webpage or application from where you want to capture the image
 
 **Steps:**
 1. On your computer, navigate and launch the _Snipping_ tool
