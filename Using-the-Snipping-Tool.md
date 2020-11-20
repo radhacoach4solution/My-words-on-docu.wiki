@@ -16,10 +16,10 @@ To grab a new image or screenshot from any application or webpage, perform the f
 Stay on the page from where you want to capture an image
 
 **Steps:**
-1. On your computer, navigate and launch the _Snipping_ tool
-3.(Optional)From the Mode drop-down, select the requires snip type
+1. On your computer, navigate and launch the _Snipping_ tool_
+3.(Optional)From the Mode drop-down, select the requires snip type_
 2. Click _**New**_
-3. Use the **+** icon to drag and drop the selected area for capture
+3. Use the **+** icon to drag and drop the selected area for capture_
 4. Save the image to your preferred location on your computer
 
 
