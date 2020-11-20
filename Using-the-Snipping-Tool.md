@@ -12,14 +12,14 @@ You can use the Snipping tool to perform the following:
 
 To grab a new image or screenshot from any application or webpage, perform the following steps:
 
-**Pre-requisites**
+**Pre-requisites:**
 Stay on the page from where you want to capture an image
 
 **Steps:**
-1. On your computer, navigate and launch the Snipping tool
+1. On your computer, navigate and launch the _Snipping_ tool
 3.(Optional)From the Mode drop-down, select the requires snip type
-2. Click New
-3. Use the + icon to drag and drop the selected area for capture
+2. Click _**New**_
+3. Use the **+** icon to drag and drop the selected area for capture
 4. Save the image to your preferred location on your computer
 
 
