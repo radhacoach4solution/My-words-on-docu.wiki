@@ -17,7 +17,7 @@ Ensure that you have kept open the webpage or application from where you want to
 
 **Steps:**
 1. On your computer, navigate and launch the _Snipping_ tool
-2. (Optional)From the Mode drop-down, select the requires snip type
+2. (Optional)From the _**Mode**_ drop-down, select the required snip type
 3. Click _**New**_
 4. Use the **+** icon to drag and drop the selected area for capture
 5. Save the image to your preferred location on your computer
