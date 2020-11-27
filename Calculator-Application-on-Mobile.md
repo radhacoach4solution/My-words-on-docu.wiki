@@ -1,7 +1,7 @@
 The Calculator App on your mobile device lets you perform simple calculations.
 This page gives you information on how to use a Calculator on your mobile device.
 
-# Using a Calculator on Your Mobile Device
+# Using the Calculator App on Mobile 
 You can perform simple calculations by using the Calculator app on your mobile device.
 
 ## Prerequisites
