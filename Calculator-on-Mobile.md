@@ -22,10 +22,12 @@ To start using the Calculator on your mobile, do the following:
 
 ### Example
 
-1. To perform addition, tap a number key
+1. To perform addition, tap 5
 
-2. Tap the addition key and then the required number key
+2. Tap the addition key and then 12
 
 3. To get the result, tap the equal key
+
+As a result, 17 is displayed.
 
 
