@@ -20,7 +20,7 @@ To start using the calculator on your mobile, do the following:
 
 4. Perform the required calculation using a combination of number keys and arithmetic operator keys for addition, subtraction etc.
 
-### ## Example
+### Example
 
 1. To perform addition, tap a number key
 
