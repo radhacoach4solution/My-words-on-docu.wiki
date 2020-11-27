@@ -9,7 +9,7 @@ To start using the calculator on your mobile, do the following:
 2.Navigate to the Calculator app 
 3.To get started, tap the Calculator app
 4.Perform the required calculation using a combination of number keys and arithmetic operator keys for addition, subtraction etc.
-For example,
+## Example
 1.To start addition, tap a number key
 2.Tap the addition key and then the required number key
 3.To get the result, tap the equal key
