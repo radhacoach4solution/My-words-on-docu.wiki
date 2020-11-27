@@ -2,7 +2,7 @@
 This page guides you on creating a new document in Excel.
 
 ## Prerequisites
-Ensure you have installed the Excel application on your computer.
+Ensure that you have installed the Excel application on your computer.
 
 To create a new document in Excel, perform the following steps:
 
