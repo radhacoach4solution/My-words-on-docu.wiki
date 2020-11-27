@@ -8,9 +8,7 @@ To create a new document in Excel, perform the following steps:
 
 ## Steps
 1. From the start menu, open the Excel application
-
 2. Under New, click Blank workbook
-
 3.(Optional)To open a new document based on the templates, click on any of the listed templates.
 
 ## Result
