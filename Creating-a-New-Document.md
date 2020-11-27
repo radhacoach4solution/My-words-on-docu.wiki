@@ -11,6 +11,9 @@ To create a new document in Excel, perform the following steps:
 2. Under New, click Blank workbook
 3. To open a new document based on the templates, click on any of the listed templates.
 
+## Result
+The new document is open for you to get started.
+
 
 
 
