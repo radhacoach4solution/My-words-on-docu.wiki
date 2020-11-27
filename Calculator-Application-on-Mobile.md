@@ -18,7 +18,7 @@ To start using the calculator on your mobile, do the following:
  
 3. To get started, tap the Calculator app
 
-4. Perform the required calculation using a combination of number keys and arithmetic operator keys for addition, subtraction etc.
+4. Perform the required calculation using a combination of number keys and arithmetic operator keys meant for addition, subtraction etc.
 
 ### Example
 
