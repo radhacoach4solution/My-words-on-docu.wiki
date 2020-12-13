@@ -5,12 +5,12 @@ There are 2 ways in which we can leverage this model of thinking:
 * Top-down 
 * Bottom-up
 
-# Top-down Approach
+# Top-Down Approach
 
 You can try the top-down approach to know the kind of changes we want to implement or bring about positively 
 at these various logical levels. In this approach, we start from the vision.
 
-# Bottom -up Approach
+# Bottom-Up Approach
 
 You can try the bottom-up approach to analyze a challenge. In this approach, we start analyzing a challenge
 from the environmental level.
