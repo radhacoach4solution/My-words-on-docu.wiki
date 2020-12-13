@@ -23,6 +23,7 @@ One of your team mates might say -
 The first statement indicates that the person is talking at beliefs level while the second statement reveals that the person is 
 talking from the capabilities and skills(ability)level.
 
+***
 Such clues help you understand, assist or support that person from the right logical level.
 
 In this approach, we start analyzing a challenge
