@@ -17,6 +17,8 @@ from the environmental level.
 
 The following infographic illustrates the bottom-up approach:
 
+https://github.com/radhacoach4solution/My-words-on-docu/blob/main/logical_levels.PNG
+
 
 
 
