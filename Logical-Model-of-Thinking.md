@@ -13,6 +13,7 @@ at these various logical levels. In this approach, we start from the vision.
 # Bottom-Up Approach
 
 You can try the bottom-up approach to analyze a challenge or thinking pattern of other individuals with whom you interact.
+
 ***
 ## Example
 
@@ -22,7 +23,6 @@ One of your team mates might say -
 
 The first statement indicates that the person is talking at beliefs level while the second statement reveals that the person is 
 talking from the capabilities and skills(ability)level.
-
 ***
 Such clues help you understand, assist or support that person from the right logical level.
 
