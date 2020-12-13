@@ -16,8 +16,11 @@ You can try the bottom-up approach to analyze a challenge or thinking pattern of
 
 ## Example
 
-One of your team mates might say - " I believe I can't take much stress" or "I can't take much stress"
-First statement indicates that the person is talking at beliefs level while the second statement reveals that the person is 
+One of your team mates might say - 
+
+" I believe I can't take much stress" or "I can't take much stress"
+
+The first statement indicates that the person is talking at beliefs level while the second statement reveals that the person is 
 talking from the capabilities and skills(ability)level.
 
 Such clues help you understand, assist or support that person from the right logical level.
