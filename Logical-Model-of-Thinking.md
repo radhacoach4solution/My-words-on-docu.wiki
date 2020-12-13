@@ -13,7 +13,7 @@ at these various logical levels. In this approach, we start from the vision.
 # Bottom-Up Approach
 
 You can try the bottom-up approach to analyze a challenge or thinking pattern of other individuals with whom you interact.
-
+***
 ## Example
 
 One of your team mates might say - 
