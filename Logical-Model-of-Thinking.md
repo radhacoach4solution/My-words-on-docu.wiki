@@ -20,7 +20,7 @@ You can try the bottom-up approach to analyze a challenge or thinking pattern of
 One of your team mates might say - 
 
 " I believe I can't handle much stress" 
-Or
+
 "I can't handle much stress"
 
 The first statement indicates that the person is talking at beliefs level. The second statement reveals that the person is 
