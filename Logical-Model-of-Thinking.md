@@ -16,7 +16,9 @@ The bottom-up approach is adopted in this infographic to analyze a challenge. In
 from the environmental level.
 
 Here is the infographic that illustrates the bottom-up approach:
+![](https://github.com/radhacoach4solution/My-words-on-docu/blob/main/radha_infographic.PNG)
 
-![](radha_infographic.PNG)
+
+
 
 
